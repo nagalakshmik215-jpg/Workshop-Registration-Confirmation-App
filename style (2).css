@@ -1,0 +1,10 @@
+document.getElementById("registrationForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+
+    document.getElementById("confirmation").innerHTML =
+        "✅ Registration Successful!<br>Welcome, " + name + "!";
+
+    document.getElementById("registrationForm").reset();
+});
